@@ -57,6 +57,10 @@ https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1551-6709.2010.01106.x
 ```Collell, Guillem, and Marie-Francine Moens. "Do Neural Network Cross-Modal Mappings Really Bridge Modalities?." arXiv preprint arXiv:1805.07616 (2018).```
 https://arxiv.org/pdf/1805.07616.pdf
 
+* Paper application of attention models on image captioning (without details of attention layer):
+
+```Xu, Kelvin, et al. "Show, attend and tell: Neural image caption generation with visual attention." International conference on machine learning. 2015.```
+https://arxiv.org/pdf/1502.03044.pdf
 
 ## How to implement?
 
